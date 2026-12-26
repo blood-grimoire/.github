@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Blood-0.0.23%20pinned-8a0303" alt="Blood 0.0.23 pinned">
-  <img src="https://img.shields.io/badge/spells-41%20of%2065%20cast-8a0303" alt="41 of 65 spells cast">
+  <img src="https://img.shields.io/badge/spells-49%20of%2065%20cast-8a0303" alt="49 of 65 spells cast">
   <img src="https://img.shields.io/badge/network-testnet%20only-3a3a3a" alt="Testnet only">
   <img src="https://img.shields.io/badge/status-CAST%20%E2%80%94%20not%20qualified-b8860b" alt="CAST — not qualified">
 </p>
@@ -43,7 +43,7 @@ Agents bound by Blood.
 A book of capability-jailed tools, written in Blood, for agent work
 on XRPL and Xahau. Ledger capability without unrestricted authority.
 
-The book holds 65 spells: 41 cast, 24 proposed.
+The book holds 65 spells: 49 cast, 16 proposed.
 Cast is not qualified. The receipts stand in COVERAGE.md.
 
 Start here:
@@ -75,9 +75,9 @@ Each spell gets its own repo. The book holds four writings:
 | First writing | 14 | 14 | 0 |
 | Communion writing | 8 | 8 | 0 |
 | Second writing | 16 | 0 | 16 |
-| Ledger writing | 28 | 20 | 8 |
+| Ledger writing | 28 | 28 | 0 |
 
-Blood Census stands in two writings, the Communion writing and the Ledger writing. The census counts the spell once. The census holds 65 spells: 41 cast, 24 proposed. The count stands on 2026-12-25. The full census stands in [GRIMOIRE.md](https://github.com/blood-grimoire/grimoire/blob/main/GRIMOIRE.md) and `agents.json`.
+Blood Census stands in two writings, the Communion writing and the Ledger writing. The census counts the spell once. The census holds 65 spells: 49 cast, 16 proposed. The count stands on 2026-12-25. The full census stands in [GRIMOIRE.md](https://github.com/blood-grimoire/grimoire/blob/main/GRIMOIRE.md) and `agents.json`.
 
 </details>
 
