@@ -14,7 +14,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Blood-0.0.23%20pinned-8a0303" alt="Blood 0.0.23 pinned">
   <img src="https://img.shields.io/badge/spells-49%20of%2065%20cast-8a0303" alt="49 of 65 spells cast">
-  <img src="https://img.shields.io/badge/network-testnet%20only-3a3a3a" alt="Testnet only">
+  <img src="https://img.shields.io/badge/network-mixed%20%E2%80%94%20see%20operating%20categories-3a3a3a" alt="Mixed networks — see operating categories">
   <img src="https://img.shields.io/badge/status-CAST%20%E2%80%94%20not%20qualified-b8860b" alt="CAST — not qualified">
 </p>
 
@@ -31,6 +31,19 @@ Blood Grimoire is a registry of small, capability-jailed tools — spells — wr
 3. **The receipts** — [COVERAGE.md](https://github.com/blood-grimoire/grimoire/blob/main/COVERAGE.md): each coverage area, its status at its proven scope, and the evidence class under the claim.
 4. **The desktop** — [bloodgrimoire.com](https://bloodgrimoire.com): SanguineOS, the court's desktop.
 5. **The tongue** — [anomalyco/blood](https://github.com/anomalyco/blood): the Blood language itself.
+6. **Current status** — [STATUS.md](https://github.com/blood-grimoire/grimoire/blob/main/STATUS.md): the book's status page, and this org's current-status pointer.
+
+## Operating categories
+
+| Category | Network | Authority |
+|---|---|---|
+| Grimoire developer tools | Local and laboratory | Declared capabilities |
+| Blood XRPL qualification | Testnet | Disposable test keys |
+| Hookcraft and Castle | Xahau testnet | Experimental account authority |
+| Ledger Console and Cartridge House | XRPL mainnet and testnet | House-controlled issuance |
+| SanguineOS | Mixed | Application-specific |
+
+The laboratory restrictions — testnet only, throwaway keys only, no payments, no production, no real secrets — bind the laboratory categories above (Grimoire developer tools, Blood XRPL qualification, and Hookcraft and Castle). They do not describe the whole org. The Cartridge House (Ledger Console and Cartridge House) runs on XRPL mainnet under house-controlled issuance, with its own stated limits.
 
 ## The greeting runs
 
@@ -83,7 +96,7 @@ Blood Census stands in two writings, the Communion writing and the Ledger writin
 
 ## The law, in brief
 
-Blood is early pre-alpha: no backward compatibility before 1.0, an ownership checker with known gaps, and unaudited cryptography and TLS. Everything here is **laboratory work** — testnet only, throwaway keys only, no payments, no production, no real secrets.
+Blood is early pre-alpha: no backward compatibility before 1.0, an ownership checker with known gaps, and unaudited cryptography and TLS. The laboratory categories (see Operating categories above) are **laboratory work** — testnet only, throwaway keys only, no payments, no production, no real secrets. Those restrictions are scoped to the laboratory categories; they are not a property of the whole org — Ledger Console and the Cartridge House operate as stated in the operating categories.
 
 A declaration is not an enforcement. Each spell's page states what the compiler enforces, what the environment enforces, and what stands on discipline alone. CAST is a statement about evidence. CAST is not qualified, and CAST is not authorized. Claims are only what the receipts show.
 
