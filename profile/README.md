@@ -75,7 +75,7 @@ It can greet you. It can do nothing else.
 | Pillar | What stands |
 |---|---|
 | **Blood XRPL** | The package lane: [blood-xrpl](https://github.com/blood-grimoire/blood-xrpl) — codec, keys, and signing, proven end to end on testnet with throwaway keys, both curves. |
-| **Blood Covenant** | The flagship: a mandate framework an agent cannot expand. Inscribed in the strategy and sequenced behind its substrate. Not built. |
+| **Blood Covenant** | The flagship: a mandate framework an agent cannot expand. The spell stands cast — [blood-covenant](https://github.com/blood-grimoire/blood-covenant) judges an unsigned transaction against a policy before anyone is asked to sign. The framework stands built through Stage 2 in [covenant-framework](https://github.com/blood-grimoire/covenant-framework), offline and synthetic only; Stage 3 qualification is in progress and the candidate is not yet qualified. Not built: live signing. No mainnet authority stands, and no Covenant spell is MCP-authorized. |
 | **Hookcraft** | Xahau Hooks written in Blood: the S0–S4 proof ladder, the Hook API cookbook, and four ruled Hooks live-fired on testnet. |
 
 <details>
